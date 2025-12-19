@@ -1,6 +1,6 @@
 # 🛡️ Email Phishing Detector — Chrome Extension
 
-* Demo project for showcase and demonstration
+* Simple Demo project for showcase and demonstration
 
 **Email Phishing Detector** is a Chrome extension designed to help users quickly identify and understand potential phishing threats within their emails. Using lightweight analysis methods, visual indicators, and user-friendly design, the extension makes email protection simple and accessible.
 
